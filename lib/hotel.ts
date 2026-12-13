@@ -1,7 +1,7 @@
 /* Facts about the hotel. Change them here and every language updates.
  * Only details confirmed by the hotel belong in this file. */
 export const SITE_URL = 'https://hotelheralodge.com';
-export const BOOKING_URL = 'https://hhl-reservations.vercel.app';
+export const BOOKING_URL = 'https://reserve.hotelheralodge.com';
 export const FACEBOOK_URL = 'https://www.facebook.com/hotelheralodge';
 export const EMAIL = 'hotelheralodge@gmail.com';
 

@@ -4,7 +4,7 @@
 
 The public website of **Hotel Hera Lodge** (Tilganga, Kathmandu, near Tribhuvan International Airport): rooms, meals, airport pickup, photos, and everything a guest needs to find the lodge and get in touch. It loads fast on any phone, speaks three languages, and can be installed on a phone's home screen like an app.
 
-Room bookings are handled by the separate reservation app, [hhl-reservations](https://github.com/teamredesignx/hhl-reservations). This website links guests to it.
+Room bookings are handled by the separate reservation app at **[reserve.hotelheralodge.com](https://reserve.hotelheralodge.com)** (code: [hhl-reservations](https://github.com/teamredesignx/hhl-reservations)). Every **Book now** button on this website links to it.
 
 ---
 
