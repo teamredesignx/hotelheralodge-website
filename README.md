@@ -132,4 +132,23 @@ The service worker only runs on `https` (or `localhost`). That means the install
 
 Plane video: *Airplane Approaching for Landing in Black and White* by Nui MALAMA, from [Pexels](https://www.pexels.com/video/airplane-approaching-for-landing-in-black-and-white-29555334/) (free to use under the Pexels license).
 
-Designed and built by [Team Redesign](https://teamredesign.com).
+---
+
+## Want a website like this?
+
+**[Team Redesign](https://teamredesign.com)** is a website redesign studio. We take confusing websites and make them clear, fast and easy to use on a phone. We designed and built this website for Hotel Hera Lodge.
+
+**[Send us your website](mailto:contact@teamredesign.com?subject=Website%20redesign&body=Hi%20Team%20Redesign%2C%20here%20is%20my%20website%3A%20)** and we'll show you what a redesign looks like.
+
+| | |
+|---|---|
+| **Website** | [teamredesign.com](https://teamredesign.com/) |
+| **Email** | [contact@teamredesign.com](mailto:contact@teamredesign.com) |
+| **GitHub** | [github.com/teamredesignx](https://github.com/teamredesignx) |
+| **Instagram** | [instagram.com/teamredesignx](https://www.instagram.com/teamredesignx/) |
+| **Facebook** | [facebook.com/teamredesignx](https://www.facebook.com/teamredesignx/) |
+| **X** | [x.com/teamredesignx](https://x.com/teamredesignx) |
+| **YouTube** | [youtube.com/@teamredesignx](https://www.youtube.com/@teamredesignx) |
+| **LinkedIn** | [linkedin.com/company/teamredesignx](https://www.linkedin.com/company/teamredesignx) |
+
+&copy; 2026 Team Redesign. All rights reserved. Built for Hotel Hera Lodge.
